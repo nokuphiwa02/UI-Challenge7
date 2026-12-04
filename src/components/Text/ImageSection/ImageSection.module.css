@@ -1,52 +1,135 @@
-.left {
-  height: 70vh;
-  width: 40vw;
- 
-}
-.left img {
-  height: 70vh;
-  width: 40vw;
-  margin: auto;
-}
-.right {
-  align-items: right;
-  flex-direction: column;
-  display: flex;
-  background-color: white;
-  color: #2b6980;
-  font-style: italic;
-  font-size: large;
-}
 
 .container {
-  position: sticky;
+  width: 100%;
   display: flex;
-  flex-direction: row;
-  justify-content: space-between;
-  margin-bottom: -40px;
-  width: 110%;
-}
-.button {
-  width: 100px;
-  height: 50px;
-  margin-left: 200px;
-  margin-top: 80px;
-  background-color:#2b6980 ;
-  color: white;
   align-items: center;
-  justify-content: center;
-  border-radius: 20px;
-  transition: black;
-}
-.button:hover {
-  color: #a3cedd;
+  justify-content: space-between;
+  gap: 60px;
+  padding: 80px 7%;
+  background-color: #ffffff;
 }
 
-@media (max-width: 600px) {
-  .container{
-    flex-direction: column;
+/* Left image */
+.left {
+  flex: 1;
+  min-width: 0;
+}
+
+.left img {
+  width: 100%;
+  height: 520px;
+  display: block;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 12px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.1);
+  transition: transform 0.4s ease;
+}
+
+.left img:hover {
+  transform: scale(1.02);
+}
+
+/* Right content */
+.content {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  min-width: 0;
+}
+
+.right {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 20px;
+}
+
+/* Button */
+.button {
+  margin-top: 10px;
+  padding: 14px 35px;
+  background-color: #b58b68;
+  color: #ffffff;
+  border: 2px solid #b58b68;
+  border-radius: 5px;
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.button:hover {
+  background-color: transparent;
+  color: #b58b68;
+  transform: translateY(-3px);
+}
+
+/* Large screens */
+@media screen and (min-width: 1200px) {
+  .container {
+    gap: 80px;
   }
-   .left img{
-    width: 400px;
+
+  .left img {
+    height: 580px;
+  }
+}
+
+/* Tablets */
+@media screen and (max-width: 992px) {
+  .container {
+    gap: 35px;
+    padding: 60px 5%;
+  }
+
+  .left img {
+    height: 430px;
+  }
+}
+
+/* Small tablets */
+@media screen and (max-width: 768px) {
+  .container {
+    flex-direction: column;
+    padding: 50px 6%;
+    gap: 35px;
+  }
+
+  .left {
+    width: 100%;
+  }
+
+  .left img {
+    height: 380px;
+  }
+
+  .right {
+    align-items: center;
+    text-align: center;
+  }
+}
+
+/* Mobile phones */
+@media screen and (max-width: 480px) {
+  .container {
+    padding: 35px 5%;
+    gap: 25px;
+  }
+
+  .left img {
+    height: 270px;
+    border-radius: 8px;
+  }
+
+  .right {
+    gap: 15px;
+  }
+
+  .button {
+    padding: 12px 28px;
+    font-size: 13px;
   }
 }
