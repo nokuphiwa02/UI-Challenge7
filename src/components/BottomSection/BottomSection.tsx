@@ -4,21 +4,12 @@ import couch from "../../assets/table.png";
 export const BottomSection = () => {
   return (
     <div className="bottom">
-      <div
-        style={{
-          backgroundImage: `url(${couch})`,
-          backgroundSize: "cover",
-          backgroundPosition: "center",
-          position: "sticky",
-          width: "110%",
-          height: "-500px",
-          marginTop: "40px",
-        }}
-      >
+      <div className="imageContainer">
+
         <img
           src={couch}
           alt="couch"
-          style={{ width: "100%", height: "-100%" }}
+          className="image"
         />
       </div>
     </div>
