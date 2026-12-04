@@ -1,43 +1,176 @@
-.main-hero {
+
+.mainHero {
   width: 100%;
+  padding: 0;
+  margin: 0;
 }
 
-.imageStyle {
-  padding: 10px;
+.hero {
   width: 100%;
-  margin: auto;
+  min-height: 600px;
+  margin-top: 41px;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  position: relative;
   display: flex;
-  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  overflow: hidden;
+}
+
+/* Dark overlay */
+.overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    90deg,
+    rgba(0, 0, 0, 0.75) 0%,
+    rgba(0, 0, 0, 0.45) 55%,
+    rgba(0, 0, 0, 0.1) 100%
+  );
+}
+
+/* Hero content */
+.heroContent {
+  position: relative;
+  z-index: 1;
+  width: 60%;
+  max-width: 750px;
+  padding: 50px 7%;
+  color: #ffffff;
+}
+
+.heroTopic {
+  font-size: 48px;
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: 2px;
+  margin-bottom: 25px;
+}
+
+.heroh2 {
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 1.8;
+  max-width: 650px;
+  color: #f0f0f0;
+  margin-bottom: 30px;
+}
+
+/* Button */
+.buttonStyle {
+  display: flex;
   align-items: center;
 }
 
 .button {
-  margin-top: 400px;
-  margin-right: 400px;
+  padding: 15px 40px;
+  background-color: #b58b68;
+  color: #ffffff;
+  border: 2px solid #b58b68;
+  border-radius: 5px;
+  font-size: 15px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  cursor: pointer;
+  transition: all 0.3s ease;
 }
 
 .button:hover {
-  color: #a3cedd;
+  background-color: transparent;
+  border-color: #ffffff;
+  transform: translateY(-3px);
 }
 
-.style.heroTopic {
-  font-size: large;
-  font-style: italic;
+/* Large screens */
+@media screen and (min-width: 1200px) {
+  .hero {
+    min-height: 650px;
+  }
+
+  .heroTopic {
+    font-size: 56px;
+  }
+
+  .heroh2 {
+    font-size: 19px;
+  }
 }
 
-.style.heroh2 {
-  font-size: larger;
-  font-style: italic;
-  color: white;
-}
-.heroContent {
-  font-size: large;
-  color: white;
+/* Tablets */
+@media screen and (max-width: 992px) {
+  .hero {
+    min-height: 500px;
+  }
+
+  .heroContent {
+    width: 75%;
+  }
+
+  .heroTopic {
+    font-size: 38px;
+  }
+
+  .heroh2 {
+    font-size: 16px;
+  }
 }
 
-@media (max-width: 600px) {
+/* Small tablets */
+@media screen and (max-width: 768px) {
+  .hero {
+    min-height: 450px;
+    margin-top: 30px;
+    background-position: center;
+  }
+
+  .heroContent {
+    width: 85%;
+    padding: 35px 5%;
+  }
+
+  .heroTopic {
+    font-size: 32px;
+  }
+
+  .heroh2 {
+    font-size: 15px;
+    line-height: 1.7;
+  }
+}
+
+/* Mobile phones */
+@media screen and (max-width: 480px) {
+  .hero {
+    min-height: 420px;
+    margin-top: 20px;
+    background-position: center;
+  }
+
+  .overlay {
+    background: rgba(0, 0, 0, 0.6);
+  }
+
+  .heroContent {
+    width: 100%;
+    padding: 25px 6%;
+  }
+
+  .heroTopic {
+    font-size: 27px;
+    letter-spacing: 1px;
+    margin-bottom: 18px;
+  }
+
+  .heroh2 {
+    font-size: 14px;
+    line-height: 1.7;
+    margin-bottom: 22px;
+  }
+
   .button {
-    margin-top: 80px;
-    margin-left: 20px;
+    padding: 12px 28px;
+    font-size: 13px;
   }
 }
